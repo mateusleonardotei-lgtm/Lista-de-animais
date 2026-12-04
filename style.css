@@ -118,3 +118,27 @@ button {
     font-size: 14px;
     cursor: pointer;
 }
+
+.espaco-secao{
+    margin-bottom: clamp(25rem, 25vw, 30rem);
+}
+
+.foto-detalhe {
+    max-height: 420px;
+    object-fit: cover;
+}
+
+.painel-detalhe-animal {
+    animation: surgirPainel 0.2s ease-out;
+}
+
+@keyframes surgirPainel {
+    from {
+        opacity: 0;
+        transform: translateY(8px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
