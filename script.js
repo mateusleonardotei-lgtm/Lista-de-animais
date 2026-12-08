@@ -259,7 +259,7 @@ const dadosAnimais = {
     leao: {
         nome: "#001 - Leão",
         cientifico: "Panthera leo",
-        imagem: "Imagens/imagens-reais/leao.jpeg",
+        imagem: "Imagens/imagens-reais/leao.jpg",
         descricao: "Grande felino social das savanas e pastagens abertas, conhecido pela juba nos machos adultos.",
         alimentacao: "Carnívoro (zebras, gnus, búfalos e presas de médio/grande porte).",
         nicho: "Predador de topo em savanas e áreas abertas, regulando populações de herbívoros.",
@@ -271,7 +271,7 @@ const dadosAnimais = {
     lobo: {
         nome: "#002 - Lobo",
         cientifico: "Canis lupus",
-        imagem: "",
+        imagem: "Imagens/imagens-reais/lobo.jpg",
         descricao: "Canídeo altamente social e resistente, adaptado a florestas, tundras, montanhas e estepes.",
         alimentacao: "Carnívoro (cervídeos, alces, castores, lebres e pequenos vertebrados).",
         nicho: "Predador de topo e dispersor/regulador ecológico em ecossistemas temperados e boreais.",
@@ -283,7 +283,7 @@ const dadosAnimais = {
     aguia: {
         nome: "#003 - Águia",
         cientifico: "Aquila chrysaetos",
-        imagem: "",
+        imagem: "Imagens/imagens-reais/aguia.jpg",
         descricao: "Ave de rapina de grande porte com visão aguçada e garras potentes para caça em áreas abertas e montanhosas.",
         alimentacao: "Carnívoro (lebres, marmotas, roedores, aves e ocasionalmente carniça).",
         nicho: "Ave de rapina de topo em regiões montanhosas, estepes e bordas florestais.",
@@ -319,7 +319,7 @@ const dadosAnimais = {
     capivara: {
         nome: "#006 - Capivara",
         cientifico: "Hydrochoerus hydrochaeris",
-        imagem: "",
+        imagem: "Imagens/imagens-reais/capivara.jpg",
         descricao: "Maior roedor vivo do mundo, de corpo robusto e adaptação semiaquática, sempre próximo a rios, lagos e brejos.",
         alimentacao: "Herbívoro (gramíneas, plantas aquáticas, cascas e vegetação ribeirinha).",
         nicho: "Herbívoro pastador de áreas úmidas e presa fundamental para grandes predadores como onças e sucuris.",
@@ -331,7 +331,7 @@ const dadosAnimais = {
     "tamandua-bandeira": {
         nome: "#007 - Tamanduá-bandeira",
         cientifico: "Myrmecophaga tridactyla",
-        imagem: "",
+        imagem: "Imagens/imagens-reais/tamandua.jpg",
         descricao: "Mamífero desdentado de focinho longo, língua pegajosa e cauda espessa em forma de bandeira, habitante de campos e cerrados.",
         alimentacao: "Insetívoro especializado (formigas e cupins, ingerindo dezenas de milhares por dia).",
         nicho: "Controlador natural de populações de formigas e cupins em savanas e florestas tropicais.",
@@ -343,7 +343,7 @@ const dadosAnimais = {
     ornitorrinco: {
         nome: "#008 - Ornitorrinco",
         cientifico: "Ornithorhynchus anatinus",
-        imagem: "",
+        imagem: "Imagens/imagens-reais/ornitorrinco.jpg",
         descricao: "Mamífero semiaquático endêmico da Austrália que põe ovos, possui bico semelhante ao de pato e cauda de castor.",
         alimentacao: "Carnívoro (larvas de insetos, camarões de água doce, vermes e pequenos crustáceos).",
         nicho: "Predador bentônico de riachos e rios de água doce, localizando presas por eletrorrecepção no bico.",
@@ -355,7 +355,7 @@ const dadosAnimais = {
     "tatu-bola-da-caatinga": {
         nome: "#009 - Tatu-bola-da-caatinga",
         cientifico: "Tolypeutes tricinctus",
-        imagem: "",
+        imagem: "Imagens/imagens-reais/tatu.jpg",
         descricao: "Tatu endêmico do Brasil capaz de se enrolar completamente em uma esfera fechada para se proteger de predadores.",
         alimentacao: "Onívoro/insetívoro (cupins, formigas, larvas, frutos e raízes).",
         nicho: "Controlador de insetos sociais e aerador superficial do solo na Caatinga e no Cerrado.",
@@ -367,7 +367,7 @@ const dadosAnimais = {
     "baleia-azul": {
         nome: "#010 - Baleia-azul",
         cientifico: "Balaenoptera musculus",
-        imagem: "",
+        imagem: "Imagens/imagens-reais/baleia.jpg",
         descricao: "Maior animal conhecido que já existiu na Terra, um cetáceo marinho de corpo hidrodinâmico e coloração azul-acinzentada.",
         alimentacao: "Carnívoro filtrador (alimenta-se quase exclusivamente de krill, ingerindo toneladas por dia).",
         nicho: "Consumidor primário/secundário de grande escala nos oceanos, ajudando na ciclagem de nutrientes marinhos.",
@@ -379,7 +379,7 @@ const dadosAnimais = {
     anta: {
         nome: "#011 - Anta",
         cientifico: "Tapirus terrestris",
-        imagem: "",
+        imagem: "Imagens/imagens-reais/anta.jpg",
         descricao: "Maior mamífero terrestre nativo do Brasil, com focinho alongado em pequena tromba flexível e excelente capacidade de natação.",
         alimentacao: "Herbívoro (folhas, brotos, frutos, ramos e plantas aquáticas).",
         nicho: "Conhecida como 'jardineira da floresta', dispersa sementes de dezenas de espécies vegetais por longas distâncias.",
@@ -391,7 +391,7 @@ const dadosAnimais = {
     "bem-te-vi": {
         nome: "#012 - Bem-te-vi",
         cientifico: "Pitangus sulphuratus",
-        imagem: "",
+        imagem: "Imagens/imagens-reais/bem_te_vi.jpg",
         descricao: "Ave passeriforme muito comum nas Américas, facilmente reconhecida pelo ventre amarelo, faixa branca na cabeça e canto característico.",
         alimentacao: "Onívoro oportunista (insetos, frutos, pequenos peixes, girinos, lagartixas e ovos).",
         nicho: "Dispersor de sementes e predador generalista tanto em ambientes naturais quanto urbanos.",
@@ -403,7 +403,7 @@ const dadosAnimais = {
     harpia: {
         nome: "#013 - Harpia (Gavião-real)",
         cientifico: "Harpia harpyja",
-        imagem: "",
+        imagem: "Imagens/imagens-reais/harpia.jpg",
         descricao: "Uma das maiores e mais poderosas águias do mundo, habitante das florestas tropicais, com crista dupla de penas e garras enormes.",
         alimentacao: "Carnívoro (preguiças, macacos, quatis, aves grandes e répteis arborícolas).",
         nicho: "Predador de topo do dossel florestal, regulando mamíferos arborícolas de médio porte.",
@@ -415,7 +415,7 @@ const dadosAnimais = {
     "bico-de-sapato": {
         nome: "#014 - Bico-de-sapato",
         cientifico: "Balaeniceps rex",
-        imagem: "",
+        imagem: "Imagens/imagens-reais/bico_sapato.jpg",
         descricao: "Ave pernalta africana de aparência pré-histórica, marcada pelo bico largo e maciço em formato de tamanco.",
         alimentacao: "Carnívoro (peixes pulmonados, bagres, tilápias, rãs e pequenos répteis aquáticos).",
         nicho: "Predador de emboscada em pântanos e brejos densos da África Oriental.",
@@ -427,7 +427,7 @@ const dadosAnimais = {
     jaburu: {
         nome: "#015 - Jaburu",
         cientifico: "Jabiru mycteria",
-        imagem: "",
+        imagem: "Imagens/imagens-reais/jabiru.jpg",
         descricao: "Maior ave voadora da América do Sul em envergadura, símbolo do Pantanal, com plumagem branca e pescoço preto com faixa vermelha.",
         alimentacao: "Carnívoro (peixes, moluscos, anfíbios, cobras aquáticas e insetos).",
         nicho: "Predador aquático de áreas alagadas, auxiliando no controle de populações de peixes em lagoas rasas.",
@@ -439,7 +439,7 @@ const dadosAnimais = {
     "arara-azul-grande": {
         nome: "#016 - Arara-azul-grande",
         cientifico: "Anodorhynchus hyacinthinus",
-        imagem: "",
+        imagem: "Imagens/imagens-reais/arara.jpg",
         descricao: "Maior espécie de psitacídeo (família dos papagaios e araras) do mundo, com plumagem azul-cobalto vibrante e anel amarelo ao redor dos olhos.",
         alimentacao: "Herbívoro especializado (castanhas e coquinhos de palmeiras como acuri e bocaiuva).",
         nicho: "Dispersora de sementes de palmeiras nativas no Pantanal, Cerrado e Amazônia.",
@@ -451,7 +451,7 @@ const dadosAnimais = {
     "jacare-do-pantanal": {
         nome: "#017 - Jacaré-do-pantanal",
         cientifico: "Caiman yacare",
-        imagem: "",
+        imagem: "Imagens/imagens-reais/jacare.jpg",
         descricao: "Crocodiliano sul-americano muito abundante em rios, corixos e baías do Pantanal, com focinho relativamente largo e dentes inferiores visíveis.",
         alimentacao: "Carnívoro (peixes como piranhas, caramujos, crustáceos, aves aquáticas e pequenos mamíferos).",
         nicho: "Predador aquático chave na manutenção do equilíbrio ecológico dos rios e lagoas pantaneiras.",
@@ -463,7 +463,7 @@ const dadosAnimais = {
     "dragao-de-komodo": {
         nome: "#018 - Dragão-de-komodo",
         cientifico: "Varanus komodoensis",
-        imagem: "",
+        imagem: "Imagens/imagens-reais/komodo.jpg",
         descricao: "Maior lagarto vivo do planeta, endêmico de ilhas da Indonésia, dotado de garras curvas, cauda musculosa e glândulas de veneno.",
         alimentacao: "Carnívoro (cervos, javalis, búfalos, aves, répteis menores e carniça).",
         nicho: "Predador de topo absoluto e necrófago dominante nas ilhas onde habita.",
@@ -475,7 +475,7 @@ const dadosAnimais = {
     "camaleao-comum": {
         nome: "#019 - Camaleão-comum",
         cientifico: "Chamaeleo chamaeleon",
-        imagem: "",
+        imagem: "Imagens/imagens-reais/camaleao.jpg",
         descricao: "Lagarto arborícola famoso por mudar de cor conforme humor, luz e temperatura, além de ter olhos independentes e língua projétil.",
         alimentacao: "Insetívoro (gafanhotos, moscas, besouros, borboletas e aranhas).",
         nicho: "Predador arborícola de insetos em arbustos e florestas mediterrâneas.",
@@ -487,7 +487,7 @@ const dadosAnimais = {
     carcara: {
         nome: "#020 - Carcará",
         cientifico: "Caracara plancus",
-        imagem: "",
+        imagem: "Imagens/imagens-reais/caracara.jpg",
         descricao: "Ave de rapina da família dos falcões muito adaptável, com face avermelhada sem penas, penacho escuro e pernas longas para caminhar no solo.",
         alimentacao: "Onívoro oportunista e carniceiro (insetos, pequenos vertebrados, ovos, frutos e carniça).",
         nicho: "Predador oportunista e limpador ambiental em campos abertos, cerrados e áreas rurais.",
@@ -499,7 +499,7 @@ const dadosAnimais = {
     jiboia: {
         nome: "#021 - Jiboia",
         cientifico: "Boa constrictor",
-        imagem: "",
+        imagem: "Imagens/imagens-reais/jiboia.jpg",
         descricao: "Serpente constritora não peçonhenta de corpo musculoso e padrões geométricos que garantem excelente camuflagem.",
         alimentacao: "Carnívoro (roedores, aves, lagartos, morcegos e pequenos mamíferos).",
         nicho: "Predador de emboscada em florestas, cerrados e caatingas, controlando populações de roedores.",
@@ -511,7 +511,7 @@ const dadosAnimais = {
     "tartaruga-de-couro": {
         nome: "#022 - Tartaruga-de-couro",
         cientifico: "Dermochelys coriacea",
-        imagem: "",
+        imagem: "Imagens/imagens-reais/tartaruga.jpg",
         descricao: "Maior tartaruga marinha do mundo, única sem casco ósseo rígido, possuindo carapaça flexível revestida por pele espessa e quilhas longitudinais.",
         alimentacao: "Carnívoro gelatinívoro (águas-vivas, salpas e outros organismos gelatinosos).",
         nicho: "Reguladora das populações de águas-vivas nos oceanos tropicais e temperados.",
@@ -523,7 +523,7 @@ const dadosAnimais = {
     "sapo-cururu": {
         nome: "#023 - Sapo-cururu",
         cientifico: "Rhinella marina",
-        imagem: "",
+        imagem: "Imagens/imagens-reais/cururu.jpg",
         descricao: "Anfíbio anuro grande e robusto, com pele verrugosa e grandes glândulas parotoides atrás dos olhos que secretam toxinas defensivas.",
         alimentacao: "Carnívoro oportunista (besouros, formigas, baratas, aranhas e pequenos vertebrados).",
         nicho: "Importante controlador de insetos terrestres em ambientes abertos, bordas de mata e áreas urbanas.",
@@ -535,7 +535,7 @@ const dadosAnimais = {
     "ra-touro": {
         nome: "#024 - Rã-touro",
         cientifico: "Lithobates catesbeianus",
-        imagem: "",
+        imagem: "Imagens/imagens-reais/ra.jpg",
         descricao: "Rã aquática de grande porte nativa da América do Norte, conhecida pelo coaxar grave semelhante ao mugido de um boi.",
         alimentacao: "Carnívoro voraz (insetos, peixes, girinos, outras rãs, cobras pequenas e aves jovens).",
         nicho: "Predador aquático generalista em lagos e brejos; fora de sua área nativa torna-se espécie invasora agressiva.",
@@ -547,7 +547,7 @@ const dadosAnimais = {
     axolote: {
         nome: "#025 - Axolote",
         cientifico: "Ambystoma mexicanum",
-        imagem: "",
+        imagem: "Imagens/imagens-reais/axelote.jpg",
         descricao: "Salamandra mexicana neotênica que mantém brânquias externas plumosas e vida totalmente aquática na fase adulta, famosa pela alta regeneração.",
         alimentacao: "Carnívoro (vermes, larvas de insetos, pequenos crustáceos e peixes diminutos).",
         nicho: "Predador bentônico de lagos de água doce (historicamente endêmico do complexo lacustre de Xochimilco, no México).",
@@ -559,7 +559,7 @@ const dadosAnimais = {
     pirarucu: {
         nome: "#026 - Pirarucu",
         cientifico: "Arapaima gigas",
-        imagem: "",
+        imagem: "Imagens/imagens-reais/pirarucu.jpg",
         descricao: "Um dos maiores peixes de água doce com escamas do mundo, nativo da bacia Amazônica, capaz de respirar ar atmosférico.",
         alimentacao: "Carnívoro (peixes diversos, crustáceos e pequenos animais próximos à superfície).",
         nicho: "Predador de topo em lagos de várzea e rios de águas calmas da Amazônia.",
@@ -571,7 +571,7 @@ const dadosAnimais = {
     "tubarao-branco": {
         nome: "#027 - Tubarão-branco",
         cientifico: "Carcharodon carcharias",
-        imagem: "",
+        imagem: "Imagens/imagens-reais/tubarao.jpg",
         descricao: "Grande tubarão lamniforme de águas costeiras e oceânicas temperadas, com olfato apurado e detecção de campos elétricos.",
         alimentacao: "Carnívoro (peixes, raias, tubarões menores, focas, leões-marinhos e carcaças de cetáceos).",
         nicho: "Superpredador marinho essencial para manter o equilíbrio das cadeias alimentares oceânicas.",
@@ -583,7 +583,7 @@ const dadosAnimais = {
     "peixe-palhaco": {
         nome: "#028 - Peixe-palhaço",
         cientifico: "Amphiprion ocellaris",
-        imagem: "",
+        imagem: "Imagens/imagens-reais/palhaco.jpg",
         descricao: "Pequeno peixe recifal alaranjado com faixas brancas que vive em relação mutualística com anêmonas-do-mar.",
         alimentacao: "Onívoro (zooplâncton, pequenas algas, copépodes e restos alimentares da anêmona).",
         nicho: "Habitante de recifes de coral que protege sua anêmona de predadores enquanto recebe abrigo entre seus tentáculos.",
@@ -595,7 +595,7 @@ const dadosAnimais = {
     tilapia: {
         nome: "#029 - Tilápia",
         cientifico: "Oreochromis niloticus",
-        imagem: "",
+        imagem: "Imagens/imagens-reais/tilapia.jpg",
         descricao: "Peixe ciclídeo originário da África, de crescimento rápido e alta resistência ambiental, amplamente cultivado no mundo.",
         alimentacao: "Onívoro (fitoplâncton, algas, plantas aquáticas, detritos e pequenos invertebrados).",
         nicho: "Consumidor primário/onívoro de águas doces quentes; fora de sua área original pode competir com peixes nativos.",
@@ -607,7 +607,7 @@ const dadosAnimais = {
     "piranha-vermelha": {
         nome: "#030 - Piranha-vermelha",
         cientifico: "Pygocentrus nattereri",
-        imagem: "",
+        imagem: "Imagens/imagens-reais/piranha.jpg",
         descricao: "Peixe sul-americano de corpo comprimido, ventre avermelhado e dentes triangulares encaixados como lâminas afiadas.",
         alimentacao: "Carnívoro/necrófago (peixes, insetos aquáticos, crustáceos e animais feridos ou mortos).",
         nicho: "Importante agente sanitário dos rios sul-americanos, eliminando peixes doentes e carcaças.",
@@ -619,7 +619,7 @@ const dadosAnimais = {
     "cavalo-marinho-comum": {
         nome: "#031 - Cavalo-marinho-comum",
         cientifico: "Hippocampus guttulatus",
-        imagem: "",
+        imagem: "Imagens/imagens-reais/cavalo_marinho.jpg",
         descricao: "Peixe ósseo marinho de postura vertical, cabeça semelhante à de um cavalo, placas ósseas no corpo e cauda preênsil.",
         alimentacao: "Carnívoro (pequenos crustáceos, larvas e zooplâncton sugados pelo focinho tubular).",
         nicho: "Micropredador de pradarias marinhas e fundos rochosos costeiros.",
@@ -631,7 +631,7 @@ const dadosAnimais = {
     "moreia-pintada": {
         nome: "#032 - Moreia-pintada",
         cientifico: "Muraena helena",
-        imagem: "",
+        imagem: "Imagens/imagens-reais/moreia.jpg",
         descricao: "Peixe alongado de corpo serpentiforme, sem escamas e com pele mucosa escura salpicada de manchas amareladas.",
         alimentacao: "Carnívoro (peixes, polvos, lulas, caranguejos e camarões).",
         nicho: "Predador noturno de fendas rochosas e recifes costeiros.",
@@ -643,7 +643,7 @@ const dadosAnimais = {
     "louva-a-deus": {
         nome: "#033 - Louva-a-deus",
         cientifico: "Mantis religiosa",
-        imagem: "",
+        imagem: "Imagens/imagens-reais/louva.jpg",
         descricao: "Inseto predador camuflado em tons de verde ou marrom, com cabeça triangular móvel e patas dianteiras raptoriais dobradas.",
         alimentacao: "Carnívoro (moscas, gafanhotos, mariposas, abelhas, aranhas e outros insetos).",
         nicho: "Predador de emboscada na vegetação, auxiliando no controle natural de insetos.",
@@ -655,7 +655,7 @@ const dadosAnimais = {
     "escorpiao-amarelo": {
         nome: "#034 - Escorpião-amarelo",
         cientifico: "Tityus serrulatus",
-        imagem: "",
+        imagem: "Imagens/imagens-reais/escorpiao.jpg",
         descricao: "Aracnídeo brasileiro de tronco escuro e patas e cauda amarelo-claras, considerado o escorpião de maior importância médica no Brasil.",
         alimentacao: "Carnívoro (baratas, grilos, aranhas e outros pequenos invertebrados).",
         nicho: "Predador noturno de invertebrados em frestas, entulhos e redes urbanas.",
@@ -667,7 +667,7 @@ const dadosAnimais = {
     "viuva-negra": {
         nome: "#035 - Viúva-negra",
         cientifico: "Latrodectus mactans",
-        imagem: "",
+        imagem: "Imagens/imagens-reais/viuva.jpg",
         descricao: "Aranha peçonhenta de abdômen globoso preto brilhante com uma marca vermelha em forma de ampulheta na face ventral.",
         alimentacao: "Carnívoro (moscas, besouros, gafanhotos, lagartas e outros artrópodes presos na teia).",
         nicho: "Predadora de insetos em teias irregulares próximas ao solo, troncos e frestas.",
@@ -679,7 +679,7 @@ const dadosAnimais = {
     "lagosta-boxeadora": {
         nome: "#036 - Lagosta-boxeadora",
         cientifico: "Odontodactylus scyllarus",
-        imagem: "",
+        imagem: "Imagens/imagens-reais/lagosta.jpg",
         descricao: "Crustáceo estomatópode colorido dos recifes do Indo-Pacífico, famoso pela visão ultracomplexa e pelo golpe mais rápido do reino animal.",
         alimentacao: "Carnívoro (caranguejos, moluscos, caramujos marinhos e pequenos peixes).",
         nicho: "Predador de recifes capaz de quebrar conchas duras com suas patas dianteiras em forma de clava.",
@@ -691,7 +691,7 @@ const dadosAnimais = {
     "abelha-europeia": {
         nome: "#037 - Abelha-europeia",
         cientifico: "Apis mellifera",
-        imagem: "",
+        imagem: "Imagens/imagens-reais/abelha.jpg",
         descricao: "Inseto eussocial produtor de mel e cera, organizado em colônias altamente estruturadas com rainha, operárias e zangões.",
         alimentacao: "Herbívoro (néctar e pólen de flores).",
         nicho: "Um dos principais polinizadores do planeta, essencial para ecossistemas e produção agrícola.",
@@ -703,7 +703,7 @@ const dadosAnimais = {
     "formiga-cabo-verde": {
         nome: "#038 - Formiga-cabo-verde",
         cientifico: "Paraponera clavata",
-        imagem: "",
+        imagem: "Imagens/imagens-reais/formiga.jpg",
         descricao: "Uma das maiores formigas do mundo, habitante das florestas tropicais sul-americanas, famosa por possuir a ferroada mais dolorosa entre os insetos.",
         alimentacao: "Onívoro (néctar extrafloral, seiva, pequenos artrópodes e presas capturadas).",
         nicho: "Predadora e forrageadora arborícola na base e no dossel das florestas úmidas.",
@@ -711,6 +711,18 @@ const dadosAnimais = {
         tamanhoMedio: "1,8 a 2,5 cm de comprimento nas operárias.",
         recorde: "Rainhas e operárias maiores podem alcançar cerca de 3,0 cm.",
         habitos: "Constrói ninhos na base de grandes árvores e forrageia individualmente em trilhas sobre os troncos."
+    },
+    "raposa-do-artico": {
+        nome: "#039 - Raposa-do-ártico",
+        cientifico: "Vulpes lagopus",
+        imagem: "Imagens/imagens-reais/raposa.jpg",
+        descricao: "Pequeno canídeo nativo das regiões árticas do hemisfério norte, altamente adaptado ao frio extremo e conhecido por mudar a cor da pelagem conforme as estações.",
+        alimentacao: "Carnívoro oportunista (lemingues, roedores, aves marinhas, ovos, peixes e carniça deixada por ursos-polares).",
+        nicho: "Predador e necrófago fundamental da tundra ártica, regulando populações de pequenos roedores como os lemingues.",
+        dimorfismo: "Discreto: machos costumam ser ligeiramente maiores e mais pesados que as fêmeas, com pelagem sazonal semelhante (branca no inverno e marrom-acinzentada no verão).",
+        tamanhoMedio: "46 a 68 cm de comprimento (sem cauda); peso médio de 2,5 a 5 kg.",
+        recorde: "Machos grandes no auge do inverno podem ultrapassar 7 a 9 kg.",
+        habitos: "Ativa ao longo de todo o ano sem hibernar; possui patas peludas, orelhas curtas para reter calor e audição capaz de localizar presas sob a neve."
     }
 };
 
