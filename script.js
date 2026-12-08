@@ -259,7 +259,7 @@ const dadosAnimais = {
     leao: {
         nome: "#001 - Leão",
         cientifico: "Panthera leo",
-        imagem: "",
+        imagem: "Imagens/imagens-reais/leao.jpeg",
         descricao: "Grande felino social das savanas e pastagens abertas, conhecido pela juba nos machos adultos.",
         alimentacao: "Carnívoro (zebras, gnus, búfalos e presas de médio/grande porte).",
         nicho: "Predador de topo em savanas e áreas abertas, regulando populações de herbívoros.",
