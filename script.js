@@ -715,7 +715,7 @@ const dadosAnimais = {
     "raposa-do-artico": {
         nome: "#039 - Raposa-do-ártico",
         cientifico: "Vulpes lagopus",
-        imagem: "Imagens/imagens-reais/raposa.jpg",
+        imagem: "craposa.jpg",
         descricao: "Pequeno canídeo nativo das regiões árticas do hemisfério norte, altamente adaptado ao frio extremo e conhecido por mudar a cor da pelagem conforme as estações.",
         alimentacao: "Carnívoro oportunista (lemingues, roedores, aves marinhas, ovos, peixes e carniça deixada por ursos-polares).",
         nicho: "Predador e necrófago fundamental da tundra ártica, regulando populações de pequenos roedores como os lemingues.",
@@ -727,7 +727,7 @@ const dadosAnimais = {
     "polvo-comum": {
         nome: "#040 - Polvo-comum",
         cientifico: "Octopus vulgaris",
-        imagem: "",
+        imagem: "Imagens/imagens-reais/polvo.jpg",
         descricao: "Molusco cefalópode de corpo mole, oito braços com ventosas, três corações e alta inteligência, capaz de mudar rapidamente de cor e textura.",
         alimentacao: "Carnívoro (caranguejos, lagostas, mariscos, caramujos e pequenos peixes).",
         nicho: "Predador bentônico inteligente de fundos rochosos e recifes costeiros.",
@@ -739,7 +739,7 @@ const dadosAnimais = {
     "agua-viva-da-lua": {
         nome: "#041 - Água-viva-da-lua",
         cientifico: "Aurelia aurita",
-        imagem: "",
+        imagem: "Imagens/imagens-reais/agua.jpg",
         descricao: "Cnidário marinho translúcido em forma de sino achatado, facilmente identificado pelas quatro gônadas em formato de ferradura visíveis no centro.",
         alimentacao: "Carnívoro planctônico (zooplâncton, pequenos crustáceos, larvas de moluscos e ovos de peixes).",
         nicho: "Consumidor pelágico de plâncton em águas costeiras temperadas e tropicais.",
@@ -751,7 +751,7 @@ const dadosAnimais = {
     "estrela-do-mar-comum": {
         nome: "#042 - Estrela-do-mar-comum",
         cientifico: "Asterias rubens",
-        imagem: "",
+        imagem: "Imagens/imagens-reais/estrela.jpg",
         descricao: "Equinodermo marinho de simetria pentarradial (cinco braços), coloração alaranjada a acastanhada e grande capacidade de regenerar braços perdidos.",
         alimentacao: "Carnívoro (mexilhões, ostras, caramujos, cracas e pequenos crustáceos).",
         nicho: "Predadora bentônica fundamental na regulação de bancos de moluscos em fundos rochosos e arenosos.",
@@ -763,7 +763,7 @@ const dadosAnimais = {
     "mico-leao-dourado": {
         nome: "#043 - Mico-leão-dourado",
         cientifico: "Leontopithecus rosalia",
-        imagem: "",
+        imagem: "Imagens/imagens-reais/mico.jpg",
         descricao: "Pequeno primata endêmico da Mata Atlântica brasileira, famoso pela pelagem longo-sedosa dourado-alaranjada que forma uma juba ao redor da face.",
         alimentacao: "Onívoro (frutos doces, néctar, insetos, aranhas, pequenos lagartos e ovos de aves).",
         nicho: "Dispersor de sementes e predador de artrópodes nas florestas costeiras do estado do Rio de Janeiro.",
@@ -775,7 +775,7 @@ const dadosAnimais = {
     "raposa-vermelha": {
         nome: "#044 - Raposa-vermelha",
         cientifico: "Vulpes vulpes",
-        imagem: "",
+        imagem: "Imagens/imagens-reais/rapos_vermelha.jpg",
         descricao: "Canídeo mais amplamente distribuído do planeta, reconhecido pela pelagem avermelhada, orelhas pontudas escuras e longa cauda felpuda com ponta branca.",
         alimentacao: "Onívoro oportunista (roedores, coelhos, aves, insetos, minhocas, frutos e restos alimentares).",
         nicho: "Mesopredador adaptável que regula populações de pequenos roedores em florestas, campos e áreas periurbanas.",
@@ -787,7 +787,7 @@ const dadosAnimais = {
     guepardo: {
         nome: "#045 - Guepardo",
         cientifico: "Acinonyx jubatus",
-        imagem: "",
+        imagem: "Imagens/imagens-reais/guepardo.jpg",
         descricao: "Animal terrestre mais rápido do mundo, de corpo esguio, pernas longas, garras semirretráteis e marcas negras em forma de lágrima no rosto.",
         alimentacao: "Carnívoro (gazelas, impalas, lebres e filhotes de antílopes).",
         nicho: "Predador corredor especializado em savanas e planícies abertas da África.",
@@ -799,7 +799,7 @@ const dadosAnimais = {
     "elefante-africano-da-savana": {
         nome: "#046 - Elefante-africano-da-savana",
         cientifico: "Loxodonta africana",
-        imagem: "",
+        imagem: "Imagens/imagens-reais/elefante.jpg",
         descricao: "Maior animal terrestre vivo, dotado de tromba musculosa, orelhas grandes para dissipar calor e longas presas de marfim.",
         alimentacao: "Herbívoro (gramíneas, folhas, cascas de árvores, raízes e frutos, consumindo mais de 150 kg por dia).",
         nicho: "Engenheiro de ecossistemas: abre trilhas, derruba árvores, dispersa sementes e escava poços d'água na seca.",
@@ -811,7 +811,7 @@ const dadosAnimais = {
     "pinguim-imperador": {
         nome: "#047 - Pinguim-imperador",
         cientifico: "Aptenodytes forsteri",
-        imagem: "",
+        imagem: "Imagens/imagens-reais/pinguim.jpg",
         descricao: "Maior e mais pesado de todos os pinguins, endêmico da Antártida, adaptado a temperaturas extremas e mergulhos profundos.",
         alimentacao: "Carnívoro (peixes antárticos, krill e lulas).",
         nicho: "Predador marinho de topo intermediário nos mares antárticos.",
@@ -823,7 +823,7 @@ const dadosAnimais = {
     "coruja-buraqueira": {
         nome: "#048 - Coruja-buraqueira",
         cientifico: "Athene cunicularia",
-        imagem: "",
+        imagem: "Imagens/imagens-reais/coruja.jpg",
         descricao: "Coruja de pequeno porte e pernas longas que vive em campos abertos e nidifica em tocas escavadas no solo.",
         alimentacao: "Carnívoro (besouros, gafanhotos, escorpiões, pequenos roedores, lagartixas e rãs).",
         nicho: "Controladora de insetos e pequenos roedores em pastagens, cerrados, restingas e áreas urbanas.",
@@ -835,7 +835,7 @@ const dadosAnimais = {
     "beija-flor-tesoura": {
         nome: "#049 - Beija-flor-tesoura",
         cientifico: "Eupetomena macroura",
-        imagem: "",
+        imagem: "Imagens/imagens-reais/beija_flor_tesoura.jpg",
         descricao: "Um dos maiores beija-flores do Brasil, facilmente reconhecido pela cabeça e peito azul-violeta metálicos e pela longa cauda bifurcada.",
         alimentacao: "Nectarívoro e insetívoro (néctar de flores e pequenos insetos e aranhas capturados em voo).",
         nicho: "Importante polinizador de diversas plantas nativas e ornamentais em áreas abertas, cerrados e cidades.",
@@ -847,7 +847,7 @@ const dadosAnimais = {
     cascavel: {
         nome: "#050 - Cascavel",
         cientifico: "Crotalus durissus",
-        imagem: "",
+        imagem: "Imagens/imagens-reais/cascavel.jpg",
         descricao: "Serpente peçonhenta da família dos viperídeos, de corpo robusto, fosseta loreal e um chocalho na ponta da cauda que vibra como alerta.",
         alimentacao: "Carnívoro (pequenos roedores, como ratos e preás, e ocasionalmente pequenas aves).",
         nicho: "Predadora terrestre de emboscada em cerrados, caatingas e campos abertos, controlando roedores.",
@@ -859,7 +859,7 @@ const dadosAnimais = {
     "iguana-verde": {
         nome: "#051 - Iguana-verde",
         cientifico: "Iguana iguana",
-        imagem: "",
+        imagem: "Imagens/imagens-reais/iguana.jpg",
         descricao: "Grande lagarto arborícola das Américas tropicais, com crista dorsal de espinhos, barbela desenvolvida sob o queixo e longa cauda.",
         alimentacao: "Herbívoro (folhas, brotos, flores e frutos maduros).",
         nicho: "Herbívoro do dossel florestal e dispersor de sementes próximo a rios e manguezais.",
@@ -871,7 +871,7 @@ const dadosAnimais = {
     "salamandra-de-fogo": {
         nome: "#052 - Salamandra-de-fogo",
         cientifico: "Salamandra salamandra",
-        imagem: "",
+        imagem: "Imagens/imagens-reais/salamandra.jpg",
         descricao: "Anfíbio urodelo europeu de pele negra brilhante com manchas ou listras amarelo-alaranjadas vibrantes que alertam sobre suas toxinas cutâneas.",
         alimentacao: "Carnívoro (minhocas, lesmas, besouros, aranhas e centopeias).",
         nicho: "Predadora de invertebrados da serrapilheira em florestas úmidas decíduas.",
@@ -883,7 +883,7 @@ const dadosAnimais = {
     "raia-jamanta": {
         nome: "#053 - Raia-jamanta",
         cientifico: "Mobula birostris",
-        imagem: "",
+        imagem: "Imagens/imagens-reais/raia.jpg",
         descricao: "Maior espécie de raia do mundo, peixe cartilaginoso pelágico com nadadeiras peitorais triangulares gigantes e lobos cefálicos junto à boca.",
         alimentacao: "Carnívoro filtrador (zooplâncton, pequenos crustáceos e larvas de peixes filtrados pelas brânquias).",
         nicho: "Filtradora pelágica de grande porte em oceanos tropicais e subtropicais, sem ferrão venenoso na cauda.",
@@ -895,7 +895,7 @@ const dadosAnimais = {
     "morcego-frugivoro-da-jamaica": {
         nome: "#054 - Morcego-frugívoro-da-jamaica",
         cientifico: "Artibeus jamaicensis",
-        imagem: "",
+        imagem: "Imagens/imagens-reais/morcego.jpg",
         descricao: "Morcego neotropical de porte médio da família dos filostomídeos, com folha nasal proeminente, sem cauda visível e listras faciais claras discretas.",
         alimentacao: "Frugívoro (figos, goiabas, mangas, frutos de embaúba, além de pólen, néctar e ocasionais insetos).",
         nicho: "Um dos mais importantes dispersores de sementes e regeneradores de florestas tropicais nas Américas.",

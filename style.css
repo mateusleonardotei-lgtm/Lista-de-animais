@@ -187,3 +187,12 @@ button {
     margin-top: 20px;
     margin-bottom: 15px;
 }
+
+/*Imagens dos animais*/
+.animal-card .card-img-top {
+    width: 100%;
+    height: 220px;        
+    object-fit: cover;    
+    object-position: center; 
+    padding: 0;         
+}
