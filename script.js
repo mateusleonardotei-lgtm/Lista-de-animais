@@ -3,7 +3,6 @@
 
 //Pesquisa dos animais
 
-
 const campoPesquisa = document.getElementById("campoPesquisa");
 const botaoPesquisar = document.getElementById("botaoPesquisar");
 const botaoFavoritos = document.getElementById("botaoFavoritos");
@@ -14,6 +13,7 @@ let modoFavoritos = false;
 
 
 // Recupera os favoritos do usuário conectado
+
 function obterFavoritos() {
 
     const usuario = localStorage.getItem("usuarioLogado");
@@ -30,6 +30,7 @@ function obterFavoritos() {
 
 
 // Atualiza os animais exibidos
+
 function atualizarAnimais() {
 
     const pesquisa = campoPesquisa? campoPesquisa.value.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").trim() : "";
@@ -60,6 +61,7 @@ function atualizarAnimais() {
 
 
 // Pesquisa enquanto digita
+
 if (campoPesquisa) {
     campoPesquisa.addEventListener("input", atualizarAnimais);
 }
@@ -71,7 +73,6 @@ if (botaoPesquisar) {
 
 
 // BOTÃO DE FAVORITOS
-
 
 if (botaoFavoritos) {
 
@@ -106,7 +107,6 @@ if (botaoFavoritos) {
 
 
 // FAVORITAR E DESFAVORITAR
-
 
 const botoesFavoritar = document.querySelectorAll(".btn-favoritar");
 
@@ -175,7 +175,6 @@ botoesFavoritar.forEach(function(botao) {
 
 // CADASTRO DE USUÁRIOS
 
-
 const formCadastro = document.getElementById("formCadastro");
 
 if (formCadastro) {
@@ -220,7 +219,6 @@ if (formCadastro) {
 }
 
 // LOGIN DE USUÁRIOS
-
 
 const formLogin = document.getElementById("formLogin");
 
@@ -906,42 +904,49 @@ const dadosAnimais = {
     }
 };
 
-const gradePrincipal = document.querySelector("#animais .row.g-4");
+const gradeAnimais = document.querySelector("#animais .row.g-4");
 
-function restaurarGrade() {
-    const painel = document.querySelector(".painel-detalhe-animal");
-    const filaBaixo = document.querySelector(".fila-cards-abaixo");
-
-    if (filaBaixo && gradePrincipal) {
-        [...filaBaixo.children].forEach((col) => {
-            gradePrincipal.appendChild(col);
-        });
-        filaBaixo.remove();
-    }
-
-    if (painel) {
-        painel.remove();
-    }
+function obterColunasAnimais() {
+    if (!gradeAnimais) return [];
+    return [...gradeAnimais.children].filter((col) =>
+        Boolean(col.querySelector(".animal-card"))
+    );
 }
 
-function criarPainelDetalhe(chave, alturaUmCard) {
+function fecharJanelaAnimal() {
+    if (!gradeAnimais) return;
+
+    const janelaAberta = gradeAnimais.querySelector(".janela-detalhe-animal");
+    if (janelaAberta) {
+        janelaAberta.remove();
+    }
+
+    obterColunasAnimais().forEach((col) => {
+        col.style.order = "";
+        delete col.dataset.janelaAberta;
+    });
+}
+
+function criarJanelaAnimal(chave, alturaUmCard) {
     const info = dadosAnimais[chave];
     if (!info) return null;
 
-    // Altura equivalente a 2 blocos de animais + gap da linha (g-4 = 1.5rem)
-    const alturaDoisBlocos = alturaUmCard ? `${alturaUmCard * 2 + 24}px` : "760px";
+    // Ocupa em altura o equivalente a 2 blocos de animais + espaçamento da linha (g-4 = 24px)
+    const alturaDoisBlocos = alturaUmCard
+        ? `${Math.round(alturaUmCard * 2 + 24)}px`
+        : "780px";
 
-    const col = document.createElement("div");
-    col.className = "col-12 col-lg-8 painel-detalhe-animal";
+    const colunaJanela = document.createElement("div");
+    colunaJanela.className = "col-12 col-lg-8 janela-detalhe-animal";
 
-    col.innerHTML = `
+    colunaJanela.innerHTML = `
         <div class="card shadow border-warning painel-dois-blocos" style="min-height: ${alturaDoisBlocos};">
             <div class="card-header bg-dark text-white d-flex justify-content-between align-items-center">
                 <div>
                     <h4 class="mb-0">${info.nome}</h4>
                     <small class="fst-italic text-warning">${info.cientifico}</small>
                 </div>
-                <button type="button" class="btn btn-sm btn-outline-light fechar-detalhe" aria-label="Fechar detalhes">✕</button>
+                <button type="button" class="btn btn-sm btn-outline-light fechar-janela-animal" aria-label="Fechar janela de detalhes">✕</button>
             </div>
             <div class="card-body d-flex flex-column justify-content-center">
                 <div class="row g-4 align-items-center">
@@ -964,8 +969,11 @@ function criarPainelDetalhe(chave, alturaUmCard) {
         </div>
     `;
 
-    col.querySelector(".fechar-detalhe").addEventListener("click", restaurarGrade);
-    return col;
+    colunaJanela
+        .querySelector(".fechar-janela-animal")
+        ?.addEventListener("click", fecharJanelaAnimal);
+
+    return colunaJanela;
 }
 
 document.querySelectorAll(".animal-card").forEach((card) => {
@@ -974,34 +982,36 @@ document.querySelectorAll(".animal-card").forEach((card) => {
     const colunaCard = card.closest('[class*="col-"]');
 
     botaoConhecer?.addEventListener("click", () => {
-        const jaAbertoNesteCard = colunaCard?.dataset.detalheAberto === "true";
-        const alturaCard = colunaCard ? colunaCard.getBoundingClientRect().height : 0;
+        if (!gradeAnimais || !colunaCard || !chave) return;
 
-        restaurarGrade();
+        const jaEstaAberta = colunaCard.dataset.janelaAberta === "true";
+        const alturaCard = colunaCard.getBoundingClientRect().height;
 
-        if (jaAbertoNesteCard || !gradePrincipal || !colunaCard) {
-            if (colunaCard) delete colunaCard.dataset.detalheAberto;
-            return;
-        }
+        fecharJanelaAnimal();
 
-        document.querySelectorAll('[data-detalhe-aberto="true"]').forEach((el) => {
-            delete el.dataset.detalheAberto;
+        if (jaEstaAberta) return;
+
+        const colunas = obterColunasAnimais();
+        const indice = colunas.indexOf(colunaCard);
+        if (indice === -1) return;
+
+        const colsPorLinha =
+            window.innerWidth >= 992 ? 3 : window.innerWidth >= 768 ? 2 : 1;
+        const inicioDaLinha = Math.floor(indice / colsPorLinha) * colsPorLinha;
+
+        // Mantém a ordem numérica original de todos os cards
+        colunas.forEach((col, i) => {
+            col.style.order = String(i * 10);
         });
-        colunaCard.dataset.detalheAberto = "true";
 
-        // Move os outros cards para uma linha logo abaixo para que apenas este card + painel fiquem na linha superior
-        const outrasColunas = [...gradePrincipal.children].filter((c) => c !== colunaCard);
-        const painel = criarPainelDetalhe(chave, alturaCard);
+        const janela = criarJanelaAnimal(chave, alturaCard);
+        if (!janela) return;
 
-        if (painel) {
-            gradePrincipal.appendChild(painel);
-        }
+        // Coloca o card selecionado e a janela de 2 colunas na mesma linha, empurrando os demais cards daquela linha
+        colunaCard.style.order = String(inicioDaLinha * 10 - 2);
+        janela.style.order = String(inicioDaLinha * 10 - 1);
+        colunaCard.dataset.janelaAberta = "true";
 
-        if (outrasColunas.length > 0) {
-            const filaBaixo = document.createElement("div");
-            filaBaixo.className = "row g-4 mt-2 fila-cards-abaixo";
-            outrasColunas.forEach((c) => filaBaixo.appendChild(c));
-            gradePrincipal.insertAdjacentElement("afterend", filaBaixo);
-        }
+        gradeAnimais.appendChild(janela);
     });
 });
