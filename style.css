@@ -9,7 +9,7 @@ body::before{
     position: fixed;
     inset: 0;
     z-index: -1;
-    background-image: url("Imagens/Gemini_Generated_Image_iynhtiynhtiynhti.jpg");
+    background-image: url("Imagens/fundo.jpg");
     background-size: cover;
     background-position: center center;
     background-repeat: no-repeat;
